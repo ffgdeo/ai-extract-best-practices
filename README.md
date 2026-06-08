@@ -1,6 +1,6 @@
 # Best Practices for `ai_extract` on Databricks
 
-A **runnable** Databricks notebook covering best practices for the `ai_extract()` SQL function — schema design, instructions, confidence scores, citations, composition patterns, and production tips.
+A reference guide (Databricks notebook) covering best practices for the `ai_extract()` SQL function — schema design, instructions, confidence scores, citations, composition patterns, and production tips.
 
 ## What's inside
 
@@ -16,11 +16,9 @@ A **runnable** Databricks notebook covering best practices for the `ai_extract()
 8. Composition patterns (`ai_parse_document` → `ai_extract`)
 9. Summary cheat sheet & anti-patterns
 
-## Running it
+## Using it
 
-Import the notebook into a Databricks workspace and attach it to a **SQL warehouse** (or a cluster) with AI Functions available and `ai_extract` v2.1 enabled in your region. Run top-to-bottom.
-
-The notebook is self-contained: a setup cell creates session-scoped temporary views with sample text, so every `%sql` cell that isn't explicitly marked as a *template* runs without any external tables or files. Cells marked **Template** require your own PDFs/volumes — update the paths before running.
+Import the notebook into a Databricks workspace to read through the guidance. The SQL snippets are illustrative examples you can copy into a SQL warehouse (with AI Functions and `ai_extract` v2.1 available in your region) and adapt to your own documents, tables, and volumes.
 
 ## License
 
